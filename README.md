@@ -43,3 +43,7 @@ To contribute a fix, fork Limen, create a branch, and open a pull request agains
 Please keep local configuration, signing keys, personal notebooks, and compiled APKs out of pull requests.
 
 By submitting a contribution, you agree to license your original contribution under the [project license](LICENSE). Only submit material you have permission to share.
+
+## Third-party notices
+
+The adapted InteractiveViewer in pdfrx retains the [Flutter license](third_party/pdfrx/notices/Flutter-LICENSE.txt). See the [PDFium license](third_party/pdfrx/notices/pdfium/licenses/pdfium.txt), the [Android PDFium binary package license](third_party/pdfrx/notices/pdfium/LICENSE) and its [dependency notices](third_party/pdfrx/notices/pdfium/licenses/) for build 7202. These components retain their own terms independently of Limen.
